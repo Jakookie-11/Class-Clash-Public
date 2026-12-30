@@ -10,7 +10,7 @@ Hier findest du Downloads, Versionsinformationen, Changelogs und Möglichkeiten,
 
 Die aktuellste Version von Class-Clash findest du hier:
 
-**[Neueste Version herunterladen](https://github.com/DEIN-NAME/Class-Clash-Public/releases/latest)**
+**[Neueste Version herunterladen](https://github.com/Jakookie-11/Class-Clash-Public/releases/latest)**
 
 ## Changelog
 
@@ -32,8 +32,8 @@ Du hast eine Idee für eine neue Funktion? Reiche einen [Feature Request](../../
 
 ## Weitere Links
 
-- [Neueste Version](https://github.com/DEIN-NAME/Class-Clash-Public/releases/latest)
-- [Alle Releases](https://github.com/DEIN-NAME/Class-Clash-Public/releases)
+- [Neueste Version](https://github.com/Jakookie-11/Class-Clash-Public/releases/latest)
+- [Alle Releases](https://github.com/Jakookie-11/Class-Clash-Public/releases)
 - [Alle gemeldeten Issues](../../issues)
 
 ---
