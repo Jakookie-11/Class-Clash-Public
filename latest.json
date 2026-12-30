@@ -4,5 +4,5 @@
     "download_url": "https://github.com/Jakookie-11/Class-Clash-Public/releases/latest",
     "download_file": "Class-Clash-0.8.0.0.zip",
     "changelog": "changelogs/0.8.0.0.json",
-    "minimum_version": "0.0.0.0"
+    "minimum_version": "0.8.0.0"
 }
