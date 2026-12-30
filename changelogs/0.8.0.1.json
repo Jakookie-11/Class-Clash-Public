@@ -1,0 +1,27 @@
+{
+  "version": "0.8.0.1",
+  "date": "2026-12-30",
+  "title": "VersionCheck überarbeitet",
+  "changes": [
+    {
+      "type": "improvement",
+      "title": "Überarbeitete Versionsprüfung",
+      "description": "Die Versionsprüfung wurde vereinfacht und strukturell verbessert. Die aktuelle Version wird nun direkt mit den Informationen aus latest.json verglichen."
+    },
+    {
+      "type": "improvement",
+      "title": "Mindestversion wird immer geprüft",
+      "description": "Die Mindestversion wird unabhängig davon überprüft, ob eine neuere Version verfügbar ist. Veraltete Versionen, die unterhalb der festgelegten Mindestversion liegen, können das Spiel nicht mehr starten."
+    },
+    {
+      "type": "improvement",
+      "title": "Bereinigung der Versionsangaben",
+      "description": "Versionsangaben werden vor dem Vergleich von überflüssigen Leerzeichen und Zeilenumbrüchen bereinigt."
+    },
+    {
+      "type": "improvement",
+      "title": "Fehlerbehandlung verbessert",
+      "description": "Fehler beim Laden der Versionsinformationen und ungültige Versionsangaben werden abgefangen, um fehlerhafte Versionsprüfungen zu vermeiden."
+    }
+  ]
+}

@@ -1,13 +1,10 @@
-# Version 0.8.0.0 – Neues Version-Controll-System
+# Class Clash – Version 0.8.0.1
 
-## Neue Features
-
-- Automatische Versionsprüfung über das öffentliche GitHub-Repository.
-- Automatisches Laden und Anzeigen neuer Changelogs.
-- Mindestversionsprüfung zum Ausschluss veralteter Spielversionen.
+**Veröffentlichungsdatum:** 30.12.2026
 
 ## Verbesserungen
 
-- Grundlegende Überarbeitung des Version-Controll-Systems.
-- Direkter Abruf und Verarbeitung von GitHub-Dateien ohne lokales Speichern.
-- Numerischer Vergleich von Versionsnummern.
+- **Versionsprüfung überarbeitet:** Die Versionsprüfung wurde vereinfacht und strukturell verbessert. Die aktuelle Version wird nun direkt mit den Informationen aus `latest.json` verglichen.
+- **Mindestversion wird immer geprüft:** Die Mindestversion wird unabhängig davon überprüft, ob eine neuere Version verfügbar ist. Versionen unterhalb der festgelegten Mindestversion können das Spiel nicht mehr starten.
+- **Bereinigung der Versionsangaben:** Versionsangaben werden vor dem Vergleich von überflüssigen Leerzeichen und Zeilenumbrüchen bereinigt.
+- **Fehlerbehandlung verbessert:** Fehler beim Laden der Versionsinformationen und ungültige Versionsangaben werden abgefangen, um fehlerhafte Versionsprüfungen zu vermeiden.
