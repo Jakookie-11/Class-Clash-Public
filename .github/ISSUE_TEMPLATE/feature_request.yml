@@ -1,0 +1,31 @@
+
+name: Verbesserungsvorschlag
+description: Eine neue Funktion oder Verbesserung für Class-Clash vorschlagen.
+title: "[FEATURE] "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Funktionsbeschreibung
+      description: Was soll hinzugefügt oder verändert werden?
+      placeholder: Beschreibe deine Idee möglichst genau.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reason
+    attributes:
+      label: Begründung
+      description: Warum wäre diese Funktion sinnvoll?
+    validations:
+      required: true
+
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Umsetzungsvorschlag
+      description: Hast du eine Idee, wie die Funktion umgesetzt werden könnte?
+    validations:
+      required: false

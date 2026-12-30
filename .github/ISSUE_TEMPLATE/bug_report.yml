@@ -1,0 +1,64 @@
+
+name: Fehler melden
+description: Einen Fehler oder ein unerwartetes Verhalten in Class-Clash melden.
+title: "[BUG] "
+labels:
+  - bug
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Spielversion
+      description: Welche Version von Class-Clash verwendest du?
+      placeholder: "0.7.0.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: operating_system
+    attributes:
+      label: Betriebssystem
+      options:
+        - Windows 11
+        - Windows 10
+        - Linux
+        - Sonstiges
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Fehlerbeschreibung
+      description: Beschreibe möglichst genau, was passiert ist.
+      placeholder: Was ist passiert?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Schritte zur Reproduktion
+      description: Wie lässt sich der Fehler nachstellen?
+      placeholder: |
+        1. Spiel starten
+        2. Shop öffnen
+        3. ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Erwartetes Verhalten
+      description: Was hätte stattdessen passieren sollen?
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Weitere Informationen
+      description: Fehlermeldungen oder sonstige hilfreiche Informationen.
+    validations:
+      required: false

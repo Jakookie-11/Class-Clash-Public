@@ -1,0 +1,21 @@
+# Betriebssystem
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Visual Studio Code
+.vscode/
+
+# Temporäre Dateien
+*.tmp
+*.temp
+*.bak
+*.old
+
+# Temporäre Archive und Builds
+*.zip
+*.exe
+*.dll
+
+# Go-Quelldateien
+*.go
