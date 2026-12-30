@@ -1,0 +1,27 @@
+{
+    "version": "0.8.0.0",
+    "date": "2026-12-30",
+    "title": "Neues Version-Controll-System",
+    "changes": [
+        {
+            "type": "feature",
+            "title": "Automatische Versionsprüfung",
+            "description": "Spielversionen werden automatisch mit den Versionsinformationen aus dem öffentlichen GitHub-Repository verglichen."
+        },
+        {
+            "type": "feature",
+            "title": "Automatische Changelog-Anzeige",
+            "description": "Neue Changelogs werden direkt aus dem GitHub-Repository geladen und im Spiel angezeigt."
+        },
+        {
+            "type": "feature",
+            "title": "Mindestversionsprüfung",
+            "description": "Veraltete Spielversionen können durch eine zentrale Mindestversionsangabe vom Spielen ausgeschlossen werden."
+        },
+        {
+            "type": "improvement",
+            "title": "Überarbeitung des Version-Controll-Systems",
+            "description": "Das Version-Controll-System wurde grundlegend überarbeitet und ermöglicht den direkten Abruf von GitHub-Dateien sowie einen numerischen Versionsvergleich."
+        }
+    ]
+}
