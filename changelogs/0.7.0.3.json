@@ -1,0 +1,12 @@
+{
+    "version": "0.7.0.3",
+    "date": "2026-12-30",
+    "title": "Testversion",
+    "changes": [
+        {
+            "type": "feature",
+            "title": "Neue Funktion",
+            "description": "Beschreibung der Änderung."
+        }
+    ]
+}
