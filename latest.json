@@ -1,8 +1,8 @@
 {
-    "version": "0.7.0.3",
+    "version": "0.7.1.0",
     "release_date": "2026-12-30",
     "download_url": "https://github.com/Jakookie-11/Class-Clash-Public/releases/latest",
-    "download_file": "Class-Clash-0.7.0.3.zip",
-    "changelog": "changelogs/0.7.0.3.json",
+    "download_file": "Class-Clash-0.7.1.0.zip",
+    "changelog": "changelogs/0.7.1.0.json",
     "minimum_version": "0.0.0.0"
 }
