@@ -1,0 +1,32 @@
+{
+  "version": "0.9.0.0",
+  "date": "2027-01-01",
+  "title": "Persönliche Anmeldung und Beta-Hinweise",
+  "changes": [
+    {
+      "type": "feature",
+      "title": "Persönliche Anmeldenachrichten",
+      "description": "Beim Anmelden können kontospezifische Nachrichten angezeigt werden. Ob die Nachricht erneut angezeigt werden soll, lässt sich direkt danach festlegen."
+    },
+    {
+      "type": "feature",
+      "title": "Geschützte Registrierung und Nachrichten",
+      "description": "Die Registrierung über das Menü sowie der Zugang zu nicht öffentlichen Anmeldenachrichten sind durch ein Masterpasswort geschützt."
+    },
+    {
+      "type": "feature",
+      "title": "Begrüßungsseite mit Beta-Hinweisen",
+      "description": "Beim ersten Start eines Spielstands werden wichtige Informationen zum Beta-Status, Feedback und zur Datensicherung angezeigt."
+    },
+    {
+      "type": "improvement",
+      "title": "Eingebettete Ressourcen",
+      "description": "Benötigte Musik, Skripte und Spieldaten werden mit dem Programm ausgeliefert und beim Start ergänzt, ohne bereits vorhandene Dateien zu überschreiben."
+    },
+    {
+      "type": "improvement",
+      "title": "Charakterfreischaltung",
+      "description": "Jakob und Simon gelten nicht mehr standardmäßig als erhalten."
+    }
+  ]
+}
