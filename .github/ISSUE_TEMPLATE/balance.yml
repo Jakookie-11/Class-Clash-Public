@@ -1,0 +1,58 @@
+name: Balance-Vorschlag
+description: Einen Vorschlag zur Balance von Klassen, Fähigkeiten, Items oder Gegnern einreichen.
+title: "[BALANCE] "
+labels:
+  - balance
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Beschreibe bitte, welche Inhalte unausgewogen wirken und warum du eine Änderung für sinnvoll hältst.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Betroffener Bereich
+      options:
+        - Klasse
+        - Fähigkeit
+        - Item oder Ausrüstung
+        - Gegner
+        - Spielmodus
+        - Belohnung
+        - Sonstiges
+    validations:
+      required: true
+
+  - type: textarea
+    id: current_state
+    attributes:
+      label: Aktueller Zustand
+      description: Beschreibe das Verhalten oder die Werte, die du unausgewogen findest.
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Auswirkung auf das Spiel
+      description: Welche Vorteile oder Nachteile entstehen durch den aktuellen Zustand?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Änderungsvorschlag
+      description: Welche konkreten Werte, Bedingungen oder Mechaniken würdest du ändern?
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Belege oder Beispiele
+      description: Füge Statistiken, Match-Beispiele oder andere nachvollziehbare Informationen hinzu.
+    validations:
+      required: false
+

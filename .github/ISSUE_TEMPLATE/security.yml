@@ -1,0 +1,52 @@
+name: Sicherheitsproblem
+description: Ein mögliches Sicherheitsproblem mit Class-Clash melden.
+title: "[SECURITY] "
+labels:
+  - security
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Für sensible oder noch nicht öffentlich bekannte Sicherheitsprobleme solltest du keine vertraulichen Details in einem öffentlichen Issue veröffentlichen.
+
+        Verwende stattdessen einen privaten Meldeweg, wenn er vom Repository bereitgestellt wird. Teile öffentlich nur die minimal nötigen Informationen.
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Art des Problems
+      options:
+        - Datenoffenlegung
+        - Berechtigungsproblem
+        - Codeausführung
+        - Manipulation
+        - Unsichere Verbindung
+        - Denial of Service
+        - Sonstiges
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Kurzbeschreibung
+      description: Beschreibe das Problem auf einer Ebene, die ohne sensiblen technischen Proof of Concept veröffentlicht werden kann.
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Mögliche Auswirkung
+      description: Welche Daten oder Systembestandteile könnten betroffen sein?
+    validations:
+      required: true
+
+  - type: textarea
+    id: contact
+    attributes:
+      label: Kontaktmöglichkeit
+      description: Wie können wir dich für Rückfragen erreichen?
+    validations:
+      required: false
+

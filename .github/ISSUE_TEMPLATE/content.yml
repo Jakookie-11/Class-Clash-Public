@@ -1,0 +1,52 @@
+name: Inhaltsvorschlag
+description: Eine neue Map, einen neuen Spielmodus, ein kosmetisches Item oder andere Inhalte vorschlagen.
+title: "[CONTENT] "
+labels:
+  - content
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Beschreibe deine Idee so, dass Ziel, Darstellung und Auswirkungen auf das Spielerlebnis nachvollziehbar sind.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Inhaltsart
+      options:
+        - Neue Klasse
+        - Neue Fähigkeit
+        - Neue Map
+        - Neuer Spielmodus
+        - Gegner oder Boss
+        - Gegenstand oder Ausrüstung
+        - Kosmetischer Inhalt
+        - Event oder Saison
+        - Sonstiges
+    validations:
+      required: true
+
+  - type: textarea
+    id: concept
+    attributes:
+      label: Konzept
+      description: Was soll der neue Inhalt sein und wie soll er funktionieren?
+    validations:
+      required: true
+
+  - type: textarea
+    id: experience
+    attributes:
+      label: Spielerlebnis
+      description: Wie verändert der Inhalt das Gameplay oder die Atmosphäre?
+    validations:
+      required: true
+
+  - type: textarea
+    id: references
+    attributes:
+      label: Referenzen oder Entwürfe
+      description: Füge optional Beschreibungen, Bilder oder Links zu eigenen Entwürfen hinzu.
+    validations:
+      required: false
+

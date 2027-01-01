@@ -5,12 +5,35 @@ title: "[FEATURE] "
 labels:
   - enhancement
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für deinen Vorschlag! Bitte beschreibe die gewünschte Funktion möglichst konkret und aus Sicht der Spielenden.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Bereich
+      description: Welcher Teil von Class-Clash wird ergänzt oder verändert?
+      options:
+        - Gameplay
+        - Benutzeroberfläche
+        - Menüs und Einstellungen
+        - Mehrspieler
+        - Leistungsoptimierung
+        - Sound oder Musik
+        - Grafik
+        - Aktualisierung oder Installation
+        - Sonstiges
+    validations:
+      required: true
+
   - type: textarea
     id: description
     attributes:
       label: Funktionsbeschreibung
-      description: Was soll hinzugefügt oder verändert werden?
-      placeholder: Beschreibe deine Idee möglichst genau.
+      description: Was soll hinzugefügt oder verändert werden? Beschreibe das gewünschte Verhalten möglichst konkret.
+      placeholder: "Als Spieler möchte ich ..., damit ..."
     validations:
       required: true
 
@@ -18,9 +41,19 @@ body:
     id: reason
     attributes:
       label: Begründung
-      description: Warum wäre diese Funktion sinnvoll?
+      description: Welches Problem löst die Funktion oder welchen Vorteil bringt sie?
+      placeholder: "Die Funktion würde helfen, weil ..."
     validations:
       required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternative Lösungen
+      description: Hast du andere Ansätze oder Workarounds bedacht?
+      placeholder: "Stattdessen könnte man auch ..."
+    validations:
+      required: false
 
   - type: textarea
     id: implementation

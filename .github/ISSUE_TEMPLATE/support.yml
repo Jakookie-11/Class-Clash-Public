@@ -1,0 +1,50 @@
+name: Frage oder Support
+description: Hilfe zu einem Spielproblem oder eine allgemeine Frage zu Class-Clash erhalten.
+title: "[SUPPORT] "
+labels:
+  - question
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Danke für deine Anfrage! Bitte prüfe vor dem Absenden auch die vorhandene Dokumentation und die bisherigen Issues.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Themenbereich
+      options:
+        - Installation oder Download
+        - Anmeldung oder Account
+        - Spielmechanik
+        - Einstellungen
+        - Mehrspieler
+        - Fehlerbehebung
+        - Sonstiges
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Spielversion
+      placeholder: "0.9.0.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Deine Frage
+      description: Beschreibe dein Anliegen so konkret wie möglich.
+    validations:
+      required: true
+
+  - type: textarea
+    id: attempts
+    attributes:
+      label: Bereits ausprobiert
+      description: Welche Schritte hast du bereits zur Lösung versucht?
+    validations:
+      required: false
+
